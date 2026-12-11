@@ -8,8 +8,7 @@ fn utmp_parse_is_sane() {
 
 #[test]
 fn logname_returns_name_or_err() {
-    match logname() {
-        Ok(n) => assert!(!n.is_empty()),
-        Err(_) => {} // acceptable in non-login contexts
-    }
+    if let Ok(n) = logname() {
+        assert!(!n.is_empty());
+    } // Err is acceptable in non-login contexts
 }
