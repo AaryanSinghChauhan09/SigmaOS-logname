@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-logname"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "logname(1)-compatible system information tool"
+upstream = []
+
+[contract]
+provides = ["logname"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "logname integration tests green"
+next_milestone = "Maintained"
