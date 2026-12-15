@@ -23,4 +23,8 @@ cargo fmt --check
 
 ## Component notes
 
-- logname(1)-compatible system information tool
+- logname(1)-compatible login-name printer: faithful port of GNU
+  coreutils logname — getlogin(3) with no fallback, permuting
+  getopt_long (empty optstring, --help/--version only), locale-quoted
+  "extra operand" diagnostic (gnulib quotearg locale style), and the
+  locale-dependent --help translation-bugs line.
