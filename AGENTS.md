@@ -28,3 +28,7 @@ cargo fmt --check
   getopt_long (empty optstring, --help/--version only), locale-quoted
   "extra operand" diagnostic (gnulib quotearg locale style), and the
   locale-dependent --help translation-bugs line.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-logname-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
