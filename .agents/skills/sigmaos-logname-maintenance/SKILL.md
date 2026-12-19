@@ -1,6 +1,6 @@
 ---
 name: sigmaos-logname-maintenance
-description: Maintain SigmaOS-logname (system): logname(1)-compatible system information tool
+description: "Maintain SigmaOS-logname (system): logname(1)-compatible system information tool"
 ---
 
 # SigmaOS-logname Maintenance & Parity Skill
