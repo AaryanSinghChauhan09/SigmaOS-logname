@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  logname
+- Provides:  `logname`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
